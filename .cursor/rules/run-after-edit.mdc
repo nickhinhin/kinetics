@@ -1,0 +1,14 @@
+---
+description: After editing the kinetics site, build and run preview automatically
+alwaysApply: true
+---
+
+# Run build after edits
+
+When you finish editing any file in this project (HTML, CSS, JS, or config):
+
+1. Run `npm run build:run` in the project root.
+2. Run it in the background so the preview server stays up.
+3. Tell the user the preview URL (e.g. http://localhost:4173/ or the port shown).
+
+Do this every time you make code changes so they can see the result without asking.

@@ -3,187 +3,200 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Kinetics - 及早預防生蛇</title>
+  <title>Kinetics - 生蛇疫苗團購優惠</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+HK:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+HK:wght@400;500;700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="/src/main.css" />
 </head>
 <body>
-  <!-- Top-left fixed nav: each line has page name; name moves with active line while scrolling -->
-  <nav class="page-nav" id="pageNav" aria-label="Page navigation">
-    <div class="nav-lines" id="navLines"></div>
-    <div class="nav-tooltip" id="navTooltip"></div>
-  </nav>
+  <main class="page-wrap">
+    <div class="content-board" id="top">
+      <section class="section-card hero-card" aria-label="生蛇疫苗團購優惠">
+        <div class="hero-top">
+          <img src="/figma/hero-product.png" alt="Shingrix 疫苗" class="hero-pack" />
+          <div class="hero-copy">
+            <p class="kicker">限時團購優惠</p>
+            <h1>預防生蛇<br>疫苗<br>團購優惠</h1>
+            <p class="hero-price">$4,800 <span>/ 2針</span></p>
+          </div>
+        </div>
 
-  <main class="fullpage">
-    <section class="page" id="page1" data-page="1" data-name="你唔知幾時會生蛇">
-      <div class="page-inner page1">
-        <h1 class="page1-title">你唔知幾時會 <span class="highlight">生蛇</span></h1>
-        <p class="page1-title">但條蛇 <span class="highlight">隨時會醒</span></p>
-        <p class="page1-sub">每<span class="highlight">3</span>人就有<span class="highlight">1</span>人會中招!</p>
-        <div class="page1-video">
+        <div class="group-grid">
+          <article class="group-card" data-group="1">
+            <h2>15人團</h2>
+            <ul>
+              <li>三高檢查一次（價值 $500）</li>
+              <li>營養師一對一指導一堂（價值 $1,800）</li>
+              <li>植物百味試飲裝 + 精美按摩梳</li>
+            </ul>
+            <div class="card-progress-head">
+              <span class="tag">招募中</span>
+              <span class="progress-text">6/10 已加入</span>
+            </div>
+            <div class="card-progress"><span class="card-progress-fill" style="width:60%"></span></div>
+            <figure class="gift-card">
+              <img src="/figma/gift-basic.png" alt="免費贈品" />
+              <figcaption>免費贈品</figcaption>
+            </figure>
+            <button class="cta-btn group-btn" type="button">團購拼單</button>
+          </article>
+
+          <article class="group-card featured" data-group="2">
+            <span class="badge">超值推介</span>
+            <h2>30人團</h2>
+            <ul>
+              <li>包含 15人團所有禮遇</li>
+              <li>額外送 OMRON 電子血壓計一部</li>
+            </ul>
+            <div class="card-progress-head">
+              <span class="tag">最後召集</span>
+              <span class="progress-text">26/30 已加入</span>
+            </div>
+            <div class="card-progress"><span class="card-progress-fill" style="width:86%"></span></div>
+            <figure class="gift-card">
+              <img src="/figma/gift-premium.png" alt="尊貴禮遇" />
+              <figcaption>尊貴禮遇</figcaption>
+            </figure>
+            <button class="cta-btn group-btn" type="button">團購拼單</button>
+          </article>
+        </div>
+
+        <div class="hero-video">
           <iframe
-            src="https://www.youtube.com/embed/jNQXAC9IVRw?rel=0"
-            title="YouTube video"
+            src="https://www.youtube.com/embed/GpcZ9vbsVdA?si=XBPXIChniGbu8yt6&rel=0"
+            title="生蛇資訊影片"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowfullscreen
           ></iframe>
         </div>
-        <p class="page1-cta-text">及早預防生蛇 即向醫生查詢</p>
-        <a href="#page2" class="cta-btn">立即預約</a>
-      </div>
-      <div class="brand">Kinetics</div>
-    </section>
+      </section>
 
-    <section class="page" id="page2" data-page="2" data-name="生蛇有幾痛?">
-      <div class="page-inner page2">
-        <h2 class="page2-title">生蛇有幾痛?</h2>
-        <p class="page2-sub">感覺像被</p>
-        <p class="page2-highlight">火槍焊</p>
-        <p class="page2-desc">好似被電擊,全身神經末梢被火燒</p>
-        <div class="page2-visual"></div>
-        <div class="page2-footer">
-          <p>生蛇未有治癒的方法,抗病毒藥物須於72小時內開始療程</p>
-          <p class="cta-line">及早預防生蛇 即向醫生查詢</p>
-          <a href="#page3" class="cta-btn">立即預約</a>
+      <section class="section-card stat-banner" aria-label="每3個就1個中">
+        <div>
+          <h2>每3個就1個中</h2>
+          <p>帶狀疱疹風險隨年齡增加，及早預防更重要。</p>
         </div>
-      </div>
-      <div class="brand">Kinetics</div>
-    </section>
+        <p class="stat-note">根據香港相關資料，39歲以上香港成年人中，多數曾帶有水痘帶狀疱疹病毒。</p>
+      </section>
 
-    <section class="page" id="page3" data-page="3" data-name="誰是高危一族?">
-      <div class="page-inner page3">
-        <div class="page3-left">
-          <h2 class="page3-title">誰是<span class="highlight">高危一族?</span></h2>
-          <div class="risk-cards">
-            <div class="risk-card"><span class="risk-icon">50+</span>50歲以上人士</div>
-            <div class="risk-card"><span class="risk-icon">水痘</span>曾出過水痘</div>
-            <div class="risk-card"><span class="risk-icon">壓力</span>心理壓力大</div>
-            <div class="risk-card"><span class="risk-icon">免疫</span>免疫力低下</div>
+      <section class="risk-grid" aria-label="生蛇併發症風險">
+        <article class="risk-card risk-left">
+          <img src="/figma/risk-left.png" alt="生蛇不只是痛" />
+          <div class="overlay-text">
+            <h3>生蛇不僅是痛</h3>
+            <p>不容忽視多種併發症</p>
           </div>
-        </div>
-        <div class="page3-right">
-          <h3>生蛇疫苗 <span class="highlight">預防方案</span></h3>
-          <div class="vaccine-visual"></div>
-          <ul class="vaccine-list">
-            <li>預防勝於治療</li>
-            <li>適合50歲以上人士</li>
-            <li>接種前請諮詢醫生</li>
+        </article>
+
+        <article class="risk-card risk-eye">
+          <img src="/figma/risk-eye.png" alt="眼部併發症" />
+          <div class="overlay-text">
+            <h3>10 - 25%</h3>
+            <p>眼部併發症</p>
+            <small>若病毒侵襲眼神經分支，臨床風險高，可能導致視力受損。</small>
+          </div>
+        </article>
+
+        <article class="risk-card risk-rare">
+          <h3>&lt;1%</h3>
+          <p>生蛇病人</p>
+          <ul>
+            <li>無菌性腦膜炎</li>
+            <li>腦炎 / 脊髓炎</li>
+            <li>面癱（貝爾氏麻痺）</li>
           </ul>
-          <div class="page3-footer">
-            <p>及早預防生蛇 即向醫生查詢</p>
-            <a href="#page4" class="cta-btn">立即預約</a>
-          </div>
-        </div>
-      </div>
-      <div class="brand">Kinetics</div>
-    </section>
+        </article>
 
-    <section class="page" id="page4" data-page="4" data-name="生蛇疫苗團購優惠">
-      <div class="page-inner page4">
-        <h2 class="page4-title">生蛇疫苗 <span class="highlight">團購優惠</span></h2>
-        <p class="page4-slogan">人越多·價越低·禮物越豐富</p>
-        <div class="group-cards">
-          <div class="group-card" data-group="1">
-            <span class="card-tag">小型團</span>
-            <p class="card-head">10人團</p>
-            <p class="card-price">$2,800/人</p>
-            <div class="card-gift">送 健康補充品一盒 (價值$200)</div>
-            <div class="card-progress">
-              <span class="card-progress-fill" style="width:50%"></span>
-              <span class="card-progress-pct">50%</span>
-            </div>
-            <p class="progress-text">5/10</p>
-            <button type="button" class="group-btn">加入團購</button>
-          </div>
-          <div class="group-card hot" data-group="2">
-            <span class="card-badge">熱門選擇</span>
-            <span class="card-tag orange">中型團</span>
-            <p class="card-head">20人團</p>
-            <p class="card-price"><s>$2,800</s> $2,500/人</p>
-            <div class="card-gift">送 基本身體檢查一次 (價值$500)<br>送 血壓計一部 (價值$300)</div>
-            <div class="card-progress">
-              <span class="card-progress-fill" style="width:12%"></span>
-              <span class="card-progress-pct">12%</span>
-            </div>
-            <p class="progress-text">6/50</p>
-            <button type="button" class="group-btn">加入團購</button>
-          </div>
-          <div class="group-card best" data-group="3">
-            <span class="card-badge star">最實價</span>
-            <span class="card-tag orange">大型團</span>
-            <p class="card-head">30人團</p>
-            <p class="card-price"><s>$2,800</s> $2,200/人</p>
-            <p class="card-save">節省$600!</p>
-            <div class="card-gift">送 全面身體檢查一次 (價值$1,200)<br>送 血壓計一部 (價值$300)<br>送 健康禮品包 (價值$500)</div>
-            <div class="card-progress">
-              <span class="card-progress-fill" style="width:17%"></span>
-              <span class="card-progress-pct">17%</span>
-            </div>
-            <p class="progress-text">8/48</p>
-            <button type="button" class="group-btn">加入團購</button>
-          </div>
-        </div>
-        <div class="page4-footer">
-          <p>及早預防生蛇 即向醫生查詢</p>
-          <a href="#page5" class="cta-btn">立即預約</a>
-        </div>
-      </div>
-      <div class="brand">Kinetics</div>
-    </section>
+        <article class="risk-card risk-heart">
+          <h3>68-78%</h3>
+          <p>心血管疾病風險</p>
+          <small>臨床數據顯示生蛇後，中風及心肌梗塞風險顯著升高。</small>
+        </article>
 
-    <section class="page" id="page5" data-page="5" data-name="選擇 Kinetics 的理由">
-      <div class="page-inner page5">
-        <h2 class="page5-title">選擇 <span class="highlight">Kinetics</span> 的理由</h2>
-        <p class="page5-sub">專業可靠・安心接種</p>
-        <div class="reasons-grid">
-          <div class="reason-card">
-            <div class="reason-img"></div>
-            <h3>疫苗正貨保證</h3>
-            <p>✓ 正品保證 安全有保障</p>
+        <article class="risk-card risk-phn">
+          <img src="/figma/risk-phn.png" alt="後遺神經痛" />
+          <div class="overlay-text">
+            <h3>5%-30%+</h3>
+            <p>後遺神經痛（PHN）</p>
+            <small>即使紅疹痊癒，神經痛仍可持續數月。</small>
           </div>
-          <div class="reason-card">
-            <div class="reason-img"></div>
-            <h3>診所環境舒適</h3>
-            <p>✓ 舒適清潔 貼心服務</p>
-          </div>
-          <div class="reason-card">
-            <div class="reason-img"></div>
-            <h3>專業醫護團隊</h3>
-            <p>✓ 專業照顧 細心服務</p>
-          </div>
-          <div class="reason-card">
-            <div class="reason-img"></div>
-            <h3>疫苗貯存品質</h3>
-            <p>✓ 低溫保存 專業管理</p>
-          </div>
-        </div>
-        <div class="page5-footer">
-          <p>及早預防生蛇 即向醫生查詢</p>
-          <a href="#page6" class="cta-btn">立即預約</a>
-        </div>
-      </div>
-      <div class="brand">Kinetics</div>
-    </section>
+        </article>
+      </section>
 
-    <section class="page" id="page6" data-page="6" data-name="生蛇,關我地每個人事!">
-      <div class="page-inner page6">
-        <h2 class="page6-title">生蛇,關我<span class="handwrite">地每個人事!</span></h2>
-        <p class="page6-sub">18歲以上高危*及50歲以上人士注意</p>
-        <div class="page6-content">
-          <div class="page6-left">
-            <p class="small">*免疫力低,</p>
+      <section class="section-card cta-panel" aria-label="免費諮詢">
+        <div>
+          <p class="kicker">立即行動</p>
+          <h2>每3個就1個中</h2>
+          <p>3月團購優惠 打針送身體檢查</p>
+        </div>
+        <button class="cta-btn cta-large" type="button">免費初步諮詢</button>
+      </section>
+
+      <section class="vaccine-heading" aria-label="新一代預防生蛇疫苗">
+        <h2>新一代預防生蛇疫苗</h2>
+        <p>50歲或以上人士 及 18歲以上高危一族</p>
+      </section>
+
+      <section class="risk-profile-grid">
+        <article class="profile-card primary">
+          <h3>曾出過水痘</h3>
+          <p>過往病史</p>
+          <div class="profile-photo-wrap">
+            <img src="/figma/chickenpox-photo.png" alt="曾出過水痘" class="profile-photo" />
           </div>
-          <div class="page6-right"></div>
-        </div>
-        <div class="page6-footer">
-          <p>及早預防生蛇 即向醫生查詢</p>
-        </div>
-      </div>
-      <div class="brand">Kinetics</div>
-    </section>
+        </article>
+
+        <article class="profile-card mini" style="--bg:url('/figma/immunity-bg.png')">
+          <h3>免疫力低下</h3>
+          <p>免疫系統較弱</p>
+        </article>
+
+        <article class="profile-card mini" style="--bg:url('/figma/stress-bg.png')">
+          <h3>心理壓力大</h3>
+          <p>生活壓力</p>
+        </article>
+
+        <article class="profile-card wide" style="--bg:url('/figma/highrisk-bg.png')">
+          <h3>高危群組</h3>
+          <p>曾患水痘者，病毒可潛伏體內；免疫力隨年齡下降，病毒可再活化。</p>
+        </article>
+      </section>
+
+      <section class="metric-grid" aria-label="疫苗效力指標">
+        <article class="metric-card">
+          <img src="/figma/icon-card-1.svg" alt="保護效力" />
+          <h3>&gt;90%</h3>
+          <p>保護效力</p>
+          <small>保護率達90%以上</small>
+        </article>
+        <article class="metric-card">
+          <img src="/figma/icon-card-2.svg" alt="完整療程" />
+          <h3>2針</h3>
+          <p>完整療程</p>
+          <small>第二針隔 2 至 6 個月</small>
+        </article>
+        <article class="metric-card">
+          <img src="/figma/icon-card-3.svg" alt="長效保護" />
+          <h3>11+年</h3>
+          <p>長效保護</p>
+          <small>高效保護達 11 年+</small>
+        </article>
+      </section>
+
+      <section class="section-card product-panel" aria-label="Shingrix 疫苗產品">
+        <img src="/figma/vaccine-product.png" alt="Shingrix 重組帶狀疱疹疫苗" />
+        <p>SHINGRIX 重組帶狀疱疹疫苗</p>
+      </section>
+    </div>
   </main>
+
+  <aside class="cta-sticky-bar" aria-label="Sticky call to action">
+    <div class="cta-sticky-inner">
+      <p class="cta-sticky-text">及早預防生蛇 即向醫生查詢</p>
+      <a href="#top" class="cta-btn cta-sticky-btn">立即預約</a>
+    </div>
+  </aside>
 
   <script type="module" src="/src/main.js"></script>
 </body>
